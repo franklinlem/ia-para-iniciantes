@@ -1,8 +1,8 @@
-# IA para Curiosos
+# Entendendo IA: do Zero ao Seu Primeiro Modelo
 
-Curso em vídeo para quem quer entender como a inteligência artificial funciona — sem precisar programar. Cada episódio responde uma pergunta comum (o que é IA, empresa × modelo, o que é token, por que ela inventa) e, no final, você constrói e treina um LLM próprio pequeno no Google Colab.
+Curso em vídeo para iniciantes, curiosos e pessoas da área que querem entender como a inteligência artificial funciona — sem precisar programar para acompanhar os conceitos. Cada episódio responde uma pergunta comum (o que é IA, empresa × modelo, o que é token, por que ela inventa) e, no final, você constrói e treina um LLM próprio pequeno no Google Colab.
 
-> Nome sugerido, aguardando aprovação. Grade completa em elaboração.
+> Curso em preparação (dezembro/2026). Começa depois do Curso Completo de PostgreSQL 19, episódio a episódio.
 
 ## Módulos
 
@@ -13,6 +13,8 @@ Curso em vídeo para quem quer entender como a inteligência artificial funciona
 
 ## Como usar este repositório
 
+- [`PLANO.md`](PLANO.md) — grade completa: 16 episódios, 4 módulos, objetivo de cada episódio
+- [`REFERENCIAS.md`](REFERENCIAS.md) — fontes usadas para montar o curso, por módulo
 - `episodio-XX/` — material e código de cada episódio (para copiar e testar)
 - `projeto-final-colab/` — notebook do projeto final (treinar seu LLM no Colab)
 
