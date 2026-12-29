@@ -1,6 +1,6 @@
 # Playlist do YouTube — Entendendo IA
 
-**URL:** https://www.youtube.com/playlist?list=PLFR7W0mCAnN4 (criada por Franklin em 29/12/2026; capa personalizada só depois do primeiro vídeo)
+**URL:** https://www.youtube.com/playlist?list=PLFR7W0mCAnN4 (criada por Franklin em 29/12/2026; Ep. 1 publicado em 29/12/2026: https://youtu.be/NAHE7hL70dI — capa personalizada já pode ser inserida)
 
 ## Título principal
 

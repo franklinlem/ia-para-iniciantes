@@ -2,9 +2,13 @@
 
 Curso em vídeo para iniciantes, curiosos e pessoas da área que querem entender como a inteligência artificial funciona — sem precisar programar para acompanhar os conceitos. Cada episódio responde uma pergunta comum (o que é IA, empresa × modelo, o que é token, por que ela inventa) e, no final, você constrói e treina um LLM próprio pequeno no Google Colab.
 
-> Curso em preparação (dezembro/2026). Começa depois do Curso Completo de PostgreSQL 19, episódio a episódio.
+> Curso em andamento (dezembro/2026), episódio a episódio.
 
 **Playlist no YouTube:** https://www.youtube.com/playlist?list=PLFR7W0mCAnN4
+
+## Episódios publicados
+
+- Ep. 1 — O que é IA, afinal? https://youtu.be/NAHE7hL70dI
 
 ## Módulos
 
