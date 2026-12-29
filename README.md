@@ -9,6 +9,7 @@ Curso em vídeo para iniciantes, curiosos e pessoas da área que querem entender
 ## Episódios publicados
 
 - Ep. 1 — O que é IA, afinal? https://youtu.be/NAHE7hL70dI
+- Ep. 2 — Empresa não é modelo https://youtu.be/SSnvMmr2xPU
 
 ## Módulos
 
