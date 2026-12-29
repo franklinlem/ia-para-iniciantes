@@ -1,5 +1,11 @@
 # Entendendo IA — Episódio 1: prompt de história em quadrinhos (NotebookLM)
 
+> **Atualização 29/12/2026:** o teste mostrou que prompt curto rende melhor
+> que este prompt longo. Use o padrão enxuto em
+> [`../PROMPT-HQ-PADRAO.md`](../PROMPT-HQ-PADRAO.md) (já preenchido para o
+> Ep. 1, com frase de fechamento e gancho, sem travar estilo visual).
+> Este arquivo fica como registro do teste.
+
 > Prompt para testar o recurso de história em quadrinhos do NotebookLM, usando `FONTE-EPISODIO-01.md` como fonte. Personagem-guia: **o gato como fio condutor**, porque ele já amarra a cena 3 (reconhecer um gato não cabe numa regra) e a cena 7 ("O gato subiu no ___"), e dá humor sem precisar inventar um mascote novo.
 
 ## Prompt pronto para colar
