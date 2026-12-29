@@ -1,5 +1,7 @@
 # Playlist do YouTube — Entendendo IA
 
+**URL:** https://www.youtube.com/playlist?list=PLFR7W0mCAnN4 (criada por Franklin em 29/12/2026; capa personalizada só depois do primeiro vídeo)
+
 ## Título principal
 
 Curso Completo: Entendendo IA do Zero ao Seu Primeiro Modelo

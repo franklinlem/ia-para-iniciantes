@@ -4,6 +4,8 @@ Curso em vídeo para iniciantes, curiosos e pessoas da área que querem entender
 
 > Curso em preparação (dezembro/2026). Começa depois do Curso Completo de PostgreSQL 19, episódio a episódio.
 
+**Playlist no YouTube:** https://www.youtube.com/playlist?list=PLFR7W0mCAnN4
+
 ## Módulos
 
 1. **O mapa** — o que é IA, empresa × modelo, token, alucinação
