@@ -12,6 +12,7 @@ Curso em vídeo para iniciantes, curiosos e pessoas da área que querem entender
 - Ep. 2 — Empresa não é modelo https://youtu.be/SSnvMmr2xPU
 - Ep. 3 — O que é um token? https://youtu.be/Ryz9HAtlpMA
 - Ep. 4 — Por que ela "inventa" coisas? https://youtu.be/iCOJOJgmTug
+- Ep. 5 — Função: a matemática por trás, sem medo https://youtu.be/HrE1iG67ZIw
 
 ## Módulos
 
